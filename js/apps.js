@@ -17,10 +17,3 @@ for (const a of apps) {
     <a class="repo" href="${a.repo}">Source on GitHub</a></p></div>`;
   list.append(li);
 }
-const t = document.getElementById("theme"), root = document.documentElement;
-const saved = localStorage.getItem("theme");
-if (saved) root.dataset.theme = saved;
-const isDark = () => root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-const sync = () => t.setAttribute("aria-pressed", isDark());
-sync();
-t.onclick = () => { root.dataset.theme = isDark() ? "light" : "dark"; localStorage.setItem("theme", root.dataset.theme); sync(); };
