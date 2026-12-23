@@ -41,3 +41,8 @@ footer{margin-top:auto;border-top:1px solid var(--line);padding:1.5rem 0;color:v
 footer .wrap{display:flex;justify-content:flex-end;align-items:center}
 .gh{gap:.5rem;color:var(--mute);text-decoration:none;font-weight:500}.gh:hover{color:var(--fg)}
 @media (max-width:30rem){footer .wrap{justify-content:center}}
+.os{position:absolute;top:1rem;right:1rem;display:flex;gap:.35rem;margin:0;padding:0;list-style:none;z-index:1}
+.os li{display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--mute)}
+.os svg{width:16px;height:16px;fill:currentColor}
+.card h2{padding-right:6.5rem}
+@media (max-width:30rem){.os{top:1.25rem;right:1.25rem}.card h2{padding-right:0}}
