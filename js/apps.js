@@ -8,6 +8,9 @@ const apps = [
   { name: "Wazzup", icon: "img/wazzup.svg", tagline: "WhatsApp on your GNOME desktop.",
     text: "An unofficial WhatsApp Web client in a native GTK 4 and libadwaita window, with calls, native notifications and a passcode lock. Not affiliated with WhatsApp or Meta.",
     site: "https://meserico.github.io/wazzup/", repo: "https://github.com/meserico/wazzup", os: ["linux"] },
+  { name: "Porta", icon: "img/porta.svg", tagline: "Every server and cloud behind one door.",
+    text: "A file browser for FTP, SFTP, WebDAV, SMB, S3, Azure, Google Drive, OneDrive, Dropbox, Nextcloud and more, with optional encryption on your own computer.",
+    site: "https://meserico.github.io/porta/", repo: "https://github.com/meserico/porta", os: ["windows", "macos", "linux"] },
 ];
 const systems = {
   windows: { name: "Windows", path: "M0,0H11.377V11.372H0ZM12.623,0H24V11.372H12.623ZM0,12.623H11.377V24H0Zm12.623,0H24V24H12.623" },
