@@ -1,8 +1,8 @@
-:root{--bg:#f7f7f5;--fg:#16181d;--mute:#5a5f6b;--card:#fff;--line:#e3e3df;--acc:#3b5bdb;--glow:rgba(59,91,219,.10);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1115;--fg:#eceef2;--mute:#a2a8b5;--card:#171a21;--line:#272b35;--acc:#8ea6ff;--glow:rgba(142,166,255,.12);color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0f1115;--fg:#eceef2;--mute:#a2a8b5;--card:#171a21;--line:#272b35;--acc:#8ea6ff;--glow:rgba(142,166,255,.12);color-scheme:dark}
+:root{--bg:#f7f7f5;--fg:#16181d;--mute:#5a5f6b;--card:#fff;--line:#e3e3df;--acc:#3b5bdb;--glow:rgba(59,91,219,.16);--glow2:rgba(214,92,170,.12);--dot:rgba(22,24,29,.07);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1115;--fg:#eceef2;--mute:#a2a8b5;--card:#171a21;--line:#272b35;--acc:#8ea6ff;--glow:rgba(142,166,255,.16);--glow2:rgba(214,92,170,.12);--dot:rgba(236,238,242,.06);color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1115;--fg:#eceef2;--mute:#a2a8b5;--card:#171a21;--line:#272b35;--acc:#8ea6ff;--glow:rgba(142,166,255,.16);--glow2:rgba(214,92,170,.12);--dot:rgba(236,238,242,.06);color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(60rem 30rem at 50% -10rem,var(--glow),transparent) no-repeat,var(--bg);color:var(--fg);min-height:100vh;display:flex;flex-direction:column}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);position:relative;isolation:isolate;color:var(--fg);min-height:100vh;display:flex;flex-direction:column}
 a{color:var(--acc)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
 .wrap{width:min(60rem,100% - 2.5rem);margin-inline:auto}
@@ -46,3 +46,6 @@ footer .wrap{display:flex;justify-content:flex-end;align-items:center}
 .os svg{width:16px;height:16px;fill:currentColor}
 .card h2{padding-right:6.5rem}
 @media (max-width:30rem){.os{top:1.25rem;right:1.25rem}.card h2{padding-right:0}}
+body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}
+body::before{background:radial-gradient(40rem 28rem at 12% -6rem,var(--glow),transparent 70%),radial-gradient(36rem 26rem at 92% 8rem,var(--glow2),transparent 70%),radial-gradient(44rem 30rem at 50% 110%,var(--glow),transparent 70%)}
+body::after{background-image:radial-gradient(var(--dot) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask-image:linear-gradient(to bottom,#000,transparent 70%);mask-image:linear-gradient(to bottom,#000,transparent 70%)}
